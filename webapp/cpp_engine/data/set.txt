@@ -1,0 +1,13 @@
+Set
+
+A set is a collection that stores unique elements with no duplicates and
+typically no guaranteed order. Sets are commonly implemented using a
+hash table (giving average O(1) insertion, deletion, and membership
+checks) or a balanced tree (giving O(log n) operations but keeping
+elements sorted). Core operations include union (combine two sets),
+intersection (common elements), and difference (elements in one set but
+not the other). Sets are useful whenever you need to track distinct
+items or quickly check whether something has already been seen, such as
+detecting duplicates or visited nodes in graph traversal.
+
+Documentation: https://www.geeksforgeeks.org/dsa/set-data-structure/

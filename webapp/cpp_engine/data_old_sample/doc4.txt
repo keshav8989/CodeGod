@@ -1,0 +1,7 @@
+Hash maps provide O(1) average case lookup time.
+Heaps are complete binary trees used in priority queues.
+A min-heap always has the smallest element at the root.
+Binary search requires a sorted array and runs in O(log n).
+Segment trees support range queries and point updates efficiently.
+Fenwick trees also called Binary Indexed Trees support prefix sums.
+Union-Find or Disjoint Set Union is used in Kruskal's algorithm.

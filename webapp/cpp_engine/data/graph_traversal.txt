@@ -1,0 +1,14 @@
+Graph Traversal: BFS and DFS
+
+Breadth-first search (BFS) and depth-first search (DFS) are the two
+fundamental algorithms for visiting all nodes in a graph or tree. BFS
+explores all neighbors at the current depth before moving deeper,
+implemented using a queue, and is the standard way to find the shortest
+path in an unweighted graph. DFS explores as far as possible along one
+branch before backtracking, implemented using a stack or recursion, and
+is useful for tasks like detecting cycles, topological sorting, and
+exploring all possible paths. Both algorithms run in O(V + E) time, where
+V is the number of vertices and E is the number of edges, since each
+node and edge is visited once.
+
+Documentation: https://www.geeksforgeeks.org/dsa/difference-between-bfs-and-dfs/

@@ -1,0 +1,14 @@
+Binary Search Tree
+
+A binary search tree (BST) is a tree where each node has at most two
+children, and for every node, all values in the left subtree are smaller
+and all values in the right subtree are larger. This ordering allows
+search, insertion, and deletion in O(log n) average time on a balanced
+tree, though a poorly balanced (skewed) tree degrades to O(n). Common
+operations include in-order traversal (visits nodes in sorted order),
+finding the minimum (leftmost node) and maximum (rightmost node), and
+deletion which requires careful handling of nodes with two children.
+Self-balancing variants like AVL trees and Red-Black trees guarantee
+O(log n) performance by rebalancing after insertions and deletions.
+
+Documentation: https://www.geeksforgeeks.org/dsa/binary-search-tree-data-structure/

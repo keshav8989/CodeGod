@@ -1,0 +1,15 @@
+Heap
+
+A heap is a tree-based data structure that satisfies the heap property:
+in a min-heap, every parent is smaller than or equal to its children; in
+a max-heap, every parent is larger than or equal to its children. This
+makes finding the minimum or maximum element an O(1) operation, while
+insertion and removal of the root are O(log n). Heaps are usually
+implemented as an array representing a complete binary tree, avoiding
+the overhead of explicit pointers. The most common use case is the
+priority queue, where the highest (or lowest) priority element is always
+served first. Heaps are also the basis of heap sort and are used in
+algorithms like Dijkstra's shortest path and Prim's minimum spanning
+tree.
+
+Documentation: https://www.geeksforgeeks.org/dsa/heap-data-structure/

@@ -1,0 +1,14 @@
+Linked List
+
+A linked list is a linear data structure where each element, called a
+node, stores its data plus a pointer to the next node. Unlike arrays,
+linked list elements are not stored in contiguous memory, so insertion
+and deletion at the head or in the middle is O(1) once you have a
+reference to the right node, without needing to shift other elements.
+Random access by index is O(n) since you must walk from the head.
+Variants include singly linked lists (next pointer only), doubly linked
+lists (next and previous pointers), and circular linked lists (tail
+points back to head). Linked lists are commonly used to implement stacks,
+queues, and adjacency lists for graphs.
+
+Documentation: https://www.geeksforgeeks.org/dsa/data-structures/linked-list/

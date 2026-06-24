@@ -1,0 +1,14 @@
+Dynamic Programming
+
+Dynamic programming (DP) is an optimization technique for problems that
+can be broken into overlapping subproblems with optimal substructure,
+meaning the optimal solution can be built from optimal solutions to
+smaller subproblems. DP avoids recomputation by storing the results of
+subproblems, either top-down with memoization (recursion plus a cache)
+or bottom-up with tabulation (filling a table iteratively from the base
+cases up). Classic DP problems include the Fibonacci sequence, the
+knapsack problem, longest common subsequence, and shortest path
+problems. The main signal that a problem might need DP is repeated
+subproblems in a naive recursive solution.
+
+Documentation: https://www.geeksforgeeks.org/dsa/dynamic-programming/

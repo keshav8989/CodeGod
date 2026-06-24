@@ -1,0 +1,7 @@
+Trie is a tree-like data structure for string searching.
+Tries support prefix-based searching and autocomplete operations.
+Patricia trie is a compressed version of a standard trie.
+String matching algorithms include KMP and Rabin-Karp.
+Suffix arrays are used in efficient string pattern searching.
+Aho-Corasick algorithm performs multi-pattern string matching.
+Trie nodes store characters and mark word endings with flags.

@@ -1,0 +1,7 @@
+Sorting algorithms are fundamental to computer science.
+Merge sort uses divide and conquer with O(n log n) complexity.
+Quick sort is an in-place sorting algorithm with average O(n log n).
+Heap sort uses a binary heap data structure for sorting.
+Counting sort and radix sort are linear time sorting algorithms.
+Bubble sort and insertion sort have O(n^2) worst case complexity.
+Tim sort is used in Python and Java standard libraries.

@@ -1,0 +1,7 @@
+Dynamic Programming is a powerful algorithmic technique.
+Graph algorithms can be combined with Dynamic Programming.
+The longest common subsequence uses dynamic programming.
+Bellman-Ford algorithm uses DP to find shortest paths even with negative edges.
+Knapsack problem is a classic DP problem.
+Memoization is a top-down approach to dynamic programming.
+Tabulation is the bottom-up approach to dynamic programming.

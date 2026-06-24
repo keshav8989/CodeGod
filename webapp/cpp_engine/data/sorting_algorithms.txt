@@ -1,0 +1,14 @@
+Sorting Algorithms
+
+Sorting algorithms arrange elements of an array or list into a defined
+order, usually ascending or descending. Comparison-based sorts include
+bubble sort and insertion sort (O(n^2), simple but slow for large
+inputs), merge sort (O(n log n), stable, divide and conquer), quicksort
+(O(n log n) average, O(n^2) worst case, generally fast in practice), and
+heap sort (O(n log n), uses a heap, not stable). Non-comparison sorts
+like counting sort and radix sort can achieve O(n) time under specific
+conditions, such as a known limited range of integer values. Choosing a
+sorting algorithm depends on factors like input size, whether stability
+matters, and whether the data is nearly sorted already.
+
+Documentation: https://www.geeksforgeeks.org/dsa/sorting-algorithms/

@@ -1,0 +1,12 @@
+Queue
+
+A queue is a linear data structure that follows First In First Out
+(FIFO) order: the first element added is the first one removed. Core
+operations are enqueue (add to the back) and dequeue (remove from the
+front), both O(1) with a proper implementation. Queues are used in
+breadth-first search (BFS), task scheduling, and buffering data streams.
+Variants include circular queues, priority queues (where elements are
+served by priority instead of arrival order), and deques (double-ended
+queues, allowing insertion and removal from both ends).
+
+Documentation: https://www.geeksforgeeks.org/dsa/queue-data-structure/

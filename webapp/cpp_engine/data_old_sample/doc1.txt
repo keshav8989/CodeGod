@@ -1,0 +1,7 @@
+Graphs are fundamental data structures in computer science.
+DFS and BFS are graph traversal algorithms.
+Graph algorithms are widely used in network analysis.
+Dijkstra's algorithm finds shortest paths in weighted graphs.
+Graph coloring is an NP-hard problem.
+Topological sorting works on directed acyclic graphs (DAG).
+A spanning tree connects all vertices with minimum edges.

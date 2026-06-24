@@ -1,0 +1,13 @@
+Hash Map
+
+A hash map (also called hash table or dictionary) stores key-value pairs
+and uses a hash function to compute an index, called a bucket, where
+each value is stored. This gives average O(1) time for insertion, lookup,
+and deletion, which is the main reason hash maps are so widely used.
+Collisions, where two keys hash to the same bucket, are handled with
+techniques like chaining (a linked list per bucket) or open addressing
+(probing for the next free slot). A poor hash function or too many
+collisions can degrade performance to O(n) in the worst case. Hash maps
+are used for caching, counting frequencies, and fast membership checks.
+
+Documentation: https://www.geeksforgeeks.org/dsa/hashing-data-structure/

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>codegod // DSA search, powered by C++</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">&gt;_</span>
+      <span class="brand-name">codegod</span>
+    </div>
+    <div class="brand-sub">C++ inverted index &middot; TF-IDF ranking &middot; trie autocomplete &middot; Gemini AI overview</div>
+  </header>
+
+  <main>
+    <form id="search-form" class="search-row" autocomplete="off">
+      <input
+        id="query-input"
+        type="text"
+        name="q"
+        placeholder="search a DSA concept, e.g. graph vs tree, sliding window"
+        autofocus
+      />
+      <button type="submit">search</button>
+    </form>
+
+    <div id="autocomplete-list" class="autocomplete-list"></div>
+
+    <div id="meta-line" class="meta-line"></div>
+
+    <section id="wiki-card" class="wiki-card hidden"></section>
+
+    <section id="results" class="results"></section>
+
+    <div id="empty-state" class="empty-state">
+      <p>No search yet. Try: <button class="chip" data-q="array">array</button>
+      <button class="chip" data-q="graph vs tree">graph vs tree</button>
+      <button class="chip" data-q="dynamic programming">dynamic programming</button>
+      <button class="chip" data-q="sliding window">sliding window</button></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span id="stats-line">loading index stats…</span>
+  </footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

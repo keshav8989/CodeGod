@@ -1,0 +1,14 @@
+Array
+
+An array is a linear data structure that stores elements in contiguous
+memory locations. Each element can be accessed directly using an index,
+which makes reading any element an O(1) operation. Arrays have a fixed
+size in most languages, decided at creation time. Inserting or deleting
+an element in the middle requires shifting other elements, making those
+operations O(n) in the worst case. Arrays are the foundation for many
+other structures like stacks, heaps, and hash tables. Common operations
+include traversal, searching (linear search O(n), binary search O(log n)
+if sorted), and sorting. Two-dimensional arrays (matrices) extend this
+idea to a grid of rows and columns.
+
+Documentation: https://www.geeksforgeeks.org/dsa/array-data-structure-guide/

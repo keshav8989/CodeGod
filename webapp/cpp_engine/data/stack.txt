@@ -1,0 +1,11 @@
+Stack
+
+A stack is a linear data structure that follows Last In First Out (LIFO)
+order: the last element added is the first one removed. The two core
+operations are push (add to the top) and pop (remove from the top), both
+O(1). Stacks are used for function call management (the call stack),
+undo features in editors, expression evaluation and syntax parsing
+(matching brackets), and depth-first search (DFS) traversal of graphs and
+trees. A stack can be implemented using an array or a linked list.
+
+Documentation: https://www.geeksforgeeks.org/dsa/stack-data-structure/

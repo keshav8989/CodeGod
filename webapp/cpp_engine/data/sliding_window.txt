@@ -1,0 +1,14 @@
+Sliding Window
+
+The sliding window technique is used to solve problems involving
+contiguous subarrays or substrings by maintaining a window, a range
+defined by two pointers, that expands or shrinks as it moves across the
+data. Instead of recomputing a result for every possible subarray, which
+would take O(n^2) or worse, sliding window updates the result
+incrementally as the window moves, often achieving O(n) overall. Fixed
+size windows keep a constant width, useful for problems like maximum sum
+of any k consecutive elements. Variable size windows grow and shrink
+based on a condition, useful for problems like the smallest subarray
+with a given sum or the longest substring without repeating characters.
+
+Documentation: https://www.geeksforgeeks.org/dsa/window-sliding-technique/

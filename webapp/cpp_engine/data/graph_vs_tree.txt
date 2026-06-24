@@ -1,0 +1,15 @@
+Graph vs Tree
+
+A tree is a special type of graph: connected, acyclic, and with exactly
+one path between any two nodes. A tree with n nodes always has exactly
+n-1 edges. A graph is more general: it can have cycles, multiple paths
+between nodes, disconnected components, and no required root node.
+Trees have a strict hierarchy (parent-child relationships) starting from
+a single root, while graphs can have arbitrary connections between
+nodes with no hierarchy implied. Trees are used for hierarchical data
+like file systems, organization charts, and binary search trees. Graphs
+are used to model networks: social connections, road maps, and
+dependency relationships. Every tree is a graph, but not every graph is
+a tree.
+
+Documentation: https://www.geeksforgeeks.org/dsa/difference-between-tree-and-graph/

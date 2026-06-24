@@ -1,0 +1,13 @@
+Two Pointers
+
+The two pointer technique uses two index variables that move through a
+data structure, usually a sorted array, to solve problems in O(n) time
+instead of the O(n^2) a brute force nested loop would require. Common
+patterns include pointers starting at opposite ends and moving toward
+each other, useful for finding a pair that sums to a target value, and
+both pointers starting at the same end and moving at different speeds,
+useful for detecting cycles in a linked list. Two pointers works well
+whenever the problem involves pairs, triplets, or a relationship between
+elements at different positions, especially on sorted data.
+
+Documentation: https://www.geeksforgeeks.org/dsa/two-pointers-technique/

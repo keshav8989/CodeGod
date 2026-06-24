@@ -1,0 +1,14 @@
+Recursion
+
+Recursion is a technique where a function calls itself to solve smaller
+instances of the same problem, until reaching a base case that stops the
+recursion. Every recursive function needs two parts: a base case (the
+simplest input, solved directly) and a recursive case (breaking the
+problem down and calling itself on a smaller piece). Each recursive call
+adds a new frame to the call stack, so deep recursion without proper base
+cases can cause a stack overflow. Recursion is a natural fit for problems
+with a self-similar structure: tree traversal, divide and conquer
+algorithms like merge sort and quicksort, and backtracking problems like
+generating permutations or solving mazes.
+
+Documentation: https://www.geeksforgeeks.org/dsa/recursion/

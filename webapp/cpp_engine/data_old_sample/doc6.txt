@@ -1,0 +1,7 @@
+Binary search trees support efficient search insert and delete operations.
+AVL trees are self-balancing binary search trees with O(log n) operations.
+Red-Black trees are another form of balanced binary search trees.
+B-trees are used in databases and file systems for disk storage.
+Inorder traversal of a BST produces a sorted sequence of elements.
+Tree rotations are used to maintain balance in AVL and red-black trees.
+Level order traversal uses a queue and visits nodes breadth-first.

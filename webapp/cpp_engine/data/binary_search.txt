@@ -1,0 +1,14 @@
+Binary Search
+
+Binary search finds a target value in a sorted array in O(log n) time by
+repeatedly halving the search range. It compares the target to the
+middle element: if equal, the search is done; if the target is smaller,
+the search continues in the left half; if larger, it continues in the
+right half. This halving is what gives binary search its logarithmic
+time complexity, dramatically faster than linear search's O(n) for large
+inputs. Binary search requires the data to be sorted beforehand. Beyond
+simple lookups, the same halving idea is used in "binary search on the
+answer" problems, where you search over a range of possible answers
+instead of array indices.
+
+Documentation: https://www.geeksforgeeks.org/dsa/binary-search/
